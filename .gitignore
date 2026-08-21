@@ -1,0 +1,17 @@
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Local data / processed index files (don't push large bin/json to Git)
+Data/processed_chunks.json
+Data/processed_embeddings.json
+Data/faiss_index.bin
+Data/faiss_index_mapping.json
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+.terraform.lock.hcl
